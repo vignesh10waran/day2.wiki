@@ -15,3 +15,13 @@ docker ps -a
 
 docker rm container name
 ![image](https://github.com/user-attachments/assets/6e4c786a-108d-4fdf-9b24-5df9a1fa6b50)
+
+docker pull docker/getting-started
+![image](https://github.com/user-attachments/assets/9d18d35d-209a-4ecd-a771-29ccf194e0df)
+
+docker image ls
+![image](https://github.com/user-attachments/assets/dd9f7ec9-d162-4498-8053-a320eeb2da01)
+
+docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/aa422f65-d6a5-4e2e-ace1-87978e463266)
+
