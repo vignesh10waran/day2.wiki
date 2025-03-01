@@ -7,4 +7,7 @@ image creation
 docker rmi nginx 
 ![image](https://github.com/user-attachments/assets/b062cd98-822d-4cac-9bde-dc6201512bd7)
 
+docker run hello-world
+![image](https://github.com/user-attachments/assets/eb34f5da-42b5-4817-9a16-bc0cd07541ec)
+
 
