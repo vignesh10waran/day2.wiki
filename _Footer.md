@@ -10,4 +10,8 @@ docker rmi nginx
 docker run hello-world
 ![image](https://github.com/user-attachments/assets/eb34f5da-42b5-4817-9a16-bc0cd07541ec)
 
+docker ps -a
+![image](https://github.com/user-attachments/assets/8c980a2f-7629-47d5-a407-176d96967e37)
 
+docker rm container name
+![image](https://github.com/user-attachments/assets/6e4c786a-108d-4fdf-9b24-5df9a1fa6b50)
