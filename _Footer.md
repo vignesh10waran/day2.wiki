@@ -31,3 +31,6 @@ docker run -d docker/getting-started
 docker run -d -p 08:80 docker/getting-started
 ![image](https://github.com/user-attachments/assets/e5b51b36-05b1-46a4-89ab-fc828efb2c28)
 
+docker login
+![image](https://github.com/user-attachments/assets/9d649fca-b616-4540-9ad2-442eb1c055f4)
+
