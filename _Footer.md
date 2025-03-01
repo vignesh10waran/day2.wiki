@@ -34,3 +34,9 @@ docker run -d -p 08:80 docker/getting-started
 docker login
 ![image](https://github.com/user-attachments/assets/9d649fca-b616-4540-9ad2-442eb1c055f4)
 
+pip install flask
+![image](https://github.com/user-attachments/assets/e29231cc-cae8-4590-b81f-4d3599eb5acb)
+
+Run the hello-world.py
+![image](https://github.com/user-attachments/assets/ee14105d-bab2-4e1a-95ae-821b54dcc426)
+
