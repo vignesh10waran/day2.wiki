@@ -25,3 +25,5 @@ docker image ls
 docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/aa422f65-d6a5-4e2e-ace1-87978e463266)
 
+docker run -d docker/getting-started
+![image](https://github.com/user-attachments/assets/84eaa1cf-2e31-494e-b888-4eb3bb4f9add)
